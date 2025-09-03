@@ -1,0 +1,25 @@
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark-mode .table {
+  color: white;
+}
+
+#expense-list tr:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.summary-card {
+  border-radius: 12px;
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  color: #000;
+}
